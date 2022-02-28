@@ -23,6 +23,7 @@ This page outlines the flash layouts of the various devices supported by OpenBK7
   the address is set as ('End of Net Info' + 0x1000) in flash_vars.c
   Designed for many writes.  Only erases once we've filled 8k.
   variables are found by search from the end at boot.
+  pls keep the variable structure small.
 ```
 
 There are Tuya logs later in flash, plus info in the last sector or two which is unknown.
