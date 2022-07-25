@@ -28,6 +28,7 @@ OpenBeken features:
 - Simple scripting and events system (allows you to mirror Tasmota rules, for example catch button click, double click, hold)
 - Automatic reconnect when WiFi network goes out
 - and much more
+- can't find what you are looking for? feel free to contribute and develop the feature yourself
 
 # BK7231T
 
@@ -36,20 +37,11 @@ For Info see [BK7231T](https://github.com/openshwprojects/OpenBK7231T_App/wiki/B
 # BK7231N
 
 For Info see [BK7231N](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231N)
-  
-# Building for XR809
 
-Get XR809 SDK:
-https://github.com/openshwprojects/OpenXR809
+# XR809 
 
-Checkout [this repository](https://github.com/openshwprojects/OpenBK7231T_App) to openxr809/project/oxr_sharedApp/shared/
-  
-Run ./build_oxr_sharedapp.sh
-  
-# Flashing for XR809
-  
-Get USB to UART converter, start phoenixMC.exe from OpenXR809 repository and follow this guide: https://www.elektroda.com/rtvforum/topic3806769.html
-  
+For Info see [XR809](https://github.com/openshwprojects/OpenBK7231T_App/wiki/XR809)
+
 # Building and flashing for BL602
 
 Follow the BL602 guide:
