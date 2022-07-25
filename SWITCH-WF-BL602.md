@@ -10,7 +10,7 @@ Flash like described [here](https://www.elektroda.com/rtvforum/topic3889041.html
 ![signal-2022-07-25-204206_003](https://user-images.githubusercontent.com/4096406/180854128-7a571b90-ef41-4cb8-8296-afa6b9ae3a24.jpeg)
 
 ## Possible config:
-![config_1](https://user-images.githubusercontent.com/4096406/180854460-7c354156-4484-4536-9793-24b5e33343cd.png)
+![grafik](https://user-images.githubusercontent.com/4096406/180864371-ff760ac7-c13a-40be-b575-6434bd07bcd8.png)
 ![config_2](https://user-images.githubusercontent.com/4096406/180854469-22d53794-5faf-45b3-af81-e4066fbe8f63.png)
 
 After you have successful flashed and configured your device, you can just use it nearly like a tasmota-device.
