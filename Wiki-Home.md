@@ -31,7 +31,7 @@ OpenBeken features:
 
 # BK7231T
 
-For Info see [BK7231T](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7321T)
+For Info see [BK7231T](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231T)
  
 # Building for BK7231N
 
