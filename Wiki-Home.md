@@ -73,38 +73,7 @@ You can set pin roles in "Configure Module" section or use one of predefined tem
 - GetReadings - returns voltage, current and power
 - ShortName
 the commands above return a single ASCII string as a reply so it's easy to parse.
-  
-  
-# RGBCW Tuya 5 PWMs LED bulb control compatible with Home Assistant
-  
-  RGBCW light bulbs are now supported and they are compatible with HA by rgb_command_template, brightness_value_template, color_temp_value_template commands. Please follow the guide below showing how to flash, setup and pair them with HA by MQTT:
-  
-  https://www.elektroda.com/rtvforum/topic3880540.html#19938487
-  
-# TuyaMCU example with QIACHIP Universal WIFI Ceiling Fan Light Remote Control Kit - BK7231N - CB2S
-  
-  Home Assistant and Node Red. Please refer to this example:
-  
-  https://www.elektroda.com/rtvforum/viewtopic.php?p=20031489#20031489
-  
-# TuyaMCU WB2S "Moes House" Dimmer configuration example with Home Assistant, see here:
-  
-https://www.elektroda.com/rtvforum/topic3898502.html
-  
-# I2C drivers system with support for MCP23017 bus expander, TC74 temperature sensor and more
-  
-  Detailed description and step by step tutorial on Elektroda.com is coming soon.
-  
-# BL0942 power metering plug (UART communication mode) support and calibration process
-    
-Please refer to this step by step guide:
-  https://www.elektroda.com/rtvforum/topic3887748.html
- 
-  
-# ZN268131 example, a smart switch that allows you to connect a bistable button
-    
-https://www.elektroda.com/rtvforum/topic3895572.html
-  
+
 # How to set relay state on device boot? (PowerOnState)
   
   There are two ways.
@@ -125,40 +94,9 @@ https://www.elektroda.com/rtvforum/topic3895572.html
   
   > backlog SetChannel 5 90
   
-  
-# Detailed flashing guides along with device teardowns
-  
- I have prepared several detailed teardowns and flashing guides for multiple supported devices. Each comes in two languages - English and Polish.
-  
-  Outdoor two relays smart switch CCWFIO232PK (BK7231T): 
-  https://www.elektroda.com/rtvforum/topic3875654.html
-  https://www.elektroda.pl/rtvforum/viewtopic.php?p=19906670#19906670
-  
-  Australian Double Power Point DETA 6922HA-Series 2 (BK7231T) (English only) 
-  https://community.home-assistant.io/t/detailed-guide-on-how-to-flash-the-new-tuya-beken-chips-with-openbk7231t/437276
+# Detailed Guides, More Info and Examples
 
-  Qiachip Smart Switch module (BK7231N/CB2S): 
-  https://www.elektroda.com/rtvforum/topic3874289.html
-  https://www.elektroda.pl/rtvforum/viewtopic.php?t=3874289&highlight=
-  
-  Tuya RGBCW 12W light bulb (raw PWMs, no I2C, BK7231N)
-  https://www.elektroda.com/rtvforum/topic3880540.html#19938487
-  https://www.elektroda.pl/rtvforum/viewtopic.php?t=3880540&highlight=
-  
-  LSPA9 CB2S + BL0942 power metering plug:
-  https://www.elektroda.com/rtvforum/topic3887748.html
-  https://www.elektroda.pl/rtvforum/viewtopic.php?t=3887748&highlight=
-  
-  XR3/XR809 water sensor guide:
-  https://www.elektroda.com/rtvforum/topic3890640.html
-  
-  https://www.elektroda.pl/rtvforum/viewtopic.php?t=3890640&highlight=
-  
-  SM2135 LED configuration
-  https://www.elektroda.com/rtvforum/topic3906898.html
-  
-  https://www.elektroda.pl/rtvforum/viewtopic.php?t=3906898
-  
+[Link](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Detailed-Guides,-Examples-and-Further-Reading)
   
 # Troubles programming by UART?
   
