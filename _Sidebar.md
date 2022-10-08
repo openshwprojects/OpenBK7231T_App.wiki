@@ -1,21 +1,32 @@
-[BK7231N](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231N)
+# Introduction
 
-[BK7231T](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231T)
+- [Wiki Home](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Wiki-Home)
 
-[Console Commands](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Console-Commands)
+# Supported MCUs
 
-- [Examples](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Examples-of-Console-Command-useage)
+- [BK7231N](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231N)
 
-[Detailed Guides, Examples and Further Reading](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Detailed-Guides,-Examples-and-Further-Reading)
+- [BK7231T](https://github.com/openshwprojects/OpenBK7231T_App/wiki/BK7231T)
 
-[Flash Layout](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Flash-Layout)
+- [W800 W801](https://github.com/openshwprojects/OpenBK7231T_App/wiki/W800-W801)
 
-[Pin Roles](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Pin-Roles)
+- [XR809](https://github.com/openshwprojects/OpenBK7231T_App/wiki/XR809)
 
-[SWITCH WF BL602](https://github.com/openshwprojects/OpenBK7231T_App/wiki/SWITCH-WF-BL602)
+# Operation
 
-[W800 W801](https://github.com/openshwprojects/OpenBK7231T_App/wiki/W800-W801)
+- [Pin Roles](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Pin-Roles)
 
-[Wiki Home](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Wiki-Home)
+- [Console Commands](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Console-Commands)
 
-[XR809](https://github.com/openshwprojects/OpenBK7231T_App/wiki/XR809)
+  - [Examples](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Examples-of-Console-Command-useage)
+
+- [Detailed Guides, Examples and Further Reading](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Detailed-Guides,-Examples-and-Further-Reading)
+
+# Technical
+
+- [Flash Layout](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Flash-Layout)
+
+- [SWITCH WF BL602](https://github.com/openshwprojects/OpenBK7231T_App/wiki/SWITCH-WF-BL602)
+
+
+
