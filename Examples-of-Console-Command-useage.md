@@ -47,6 +47,11 @@ We also need to capture the current relay values, which look like
 <device>/<channel>/get <value 0|1>
 ```
 
+Once tested, the commands can be run at boot by adding this startup command line in `Change Startup Command Text`:
+
+`backlog addEventHandler OnClick 14 publish button click; addEventHandler OnDblClick 14 publish button dblclick`
+
+
 ## Controlling the LED
 
 I chose to use the LED on channel 6 as the feedback to the 'menu' state.  To control this over MQTT, we send
