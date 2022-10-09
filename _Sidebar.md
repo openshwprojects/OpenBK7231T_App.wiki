@@ -28,5 +28,7 @@
 
 - [SWITCH WF BL602](https://github.com/openshwprojects/OpenBK7231T_App/wiki/SWITCH-WF-BL602)
 
+- [tuya-cloudcutter flashing - T and N only?](https://github.com/openshwprojects/OpenBK7231T_App/wiki/tuya-cloudcutter-flashing)
+
 
 
