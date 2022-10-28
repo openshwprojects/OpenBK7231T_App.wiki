@@ -175,3 +175,65 @@ void interruptinit(){
 ```
 
 </details>
+
+
+<details>
+  <summary>Free Rtos - malloc and stack</summary>
+
+# malloc and friends
+
+The memory allocation functions in freertos are in heap_4.c - pcPortMalloc, etc.
+
+In the applicaiton.mk, the linker flags `-Wl,-wrap,malloc` and associated linker flags cause the linker itself to call `__wrap_malloc` wherever `malloc` is called, even from any libraries.
+
+The `__wrap_xxx` functions for memory routines are in mem_arch.c
+
+Note that realloc is implemented as malloc, copy, free.  We think because the pvPortRealloc function does not free up memory if the size is reduced.
+
+The heap area is the remaining ram after C memory has been given by the linker.  It's defined as this memory range (~128kbytes):
+
+```
+    #define HEAP_START_ADDRESS    (void*)&_empty_ram
+    #define HEAP_END_ADDRESS      (void*)(0x00400000 + 256 * 1024)
+```
+
+The heap itself is filled with malloc structures (one initially) like:
+
+```
+// from heap_4.c
+typedef struct A_BLOCK_LINK
+{
+	struct A_BLOCK_LINK *pxNextFreeBlock;	/*<< The next free block in the list. */
+	size_t xBlockSize;						/*<< The size of the free block. */
+} BlockLink_t;
+```
+
+and the pvPortMalloc routines manipulate this area. Blocks are kept in a freelist.  There is no used list.
+
+However, as the area is 'filled' with blocks, the whole area can be scanned for consistency and statistics - see memtest.c in OBK for routines which can check the heap.
+
+# general use of -wrap
+
+the linker option -wrap is a generally useful function.  Once a function is wrapped, you can provide the new function as `__wrap_fn_name`, and the original function is available as `__real_fn_name`.  An example of it's use is in memtest.c in OpenBeken, where some diagnostic wrapping of `pvPortMalloc` can be enabled though flags in the makefile, modifying the way malloc behaves to add guard bytes around allocs, and allow checking of caller.
+
+# freertos stacks & threads
+
+The stacks for threads are allocated using pvPortMalloc directly at thread creation.  So, stack overflow WILL corrupt the heap (malloc space).
+
+FreeRtos tries to keep it's internal structures private.  However, see memtest.c/.h where we have 'broken into' the freertos structures to provide some useful functionality.
+
+NOTE: With different SDKs or FreeRtos changes - this copied structure definition may be invalid!!!!
+
+e.g. using a line of assembler (see GETSTACK in memtest.h), we can extract the stack pointer, and by examining the current thread we can get the start of stack, and from this the size of the allocation, and so are able to know where we are in the stack (see stackCheck(percentMax) in memtest.c).
+
+Freertos can (does in our case) check for stack overflow - but only on task switch, so it may not tell you every time, and won't avoid a crash.  The Freertos stack check results in a serial log and hard stop.  An uncaught stack overflow may or may not cause immediate death.
+
+# caller address
+
+For deep debugging, in arm we can get the caller address from within a function.  See GETCALLERADDR in memtest.c
+
+e.g. when deeply diagnosing malloc, I modified __wrap_malloc to log and print the caller addr, which then could identify the function from the .map file.
+
+So, combined with -wrap described above, this can be very useful in diagnosing a crash in a commonly used function to identify where it was called from, but unfortunately for malloc and friends, it requires a modification to the SDK.
+
+</details>
