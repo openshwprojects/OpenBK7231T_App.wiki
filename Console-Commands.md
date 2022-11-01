@@ -36,13 +36,13 @@ There are multiple console commands that allow you to automate your devices. Com
 | DGR_SendPower     | [GroupName][ChannelValues][ChannelsCount] | Sends a POWER message to given Tasmota Device Group with no reliability. Requires no prior setup and can control any group, but won't retransmit. |
 | DGR_SendBrightness     | [GroupName][Brightness] | Sends a Brightness message to given Tasmota Device Group with no reliability. Requires no prior setup and can control any group, but won't retransmit. |
 | lfssize | | Log the current in-use and configures size of the LFS flash. |
-| lfssize | 0xnnnn | Set the configured LFS flash size and Log the current in-use and configures size of the LFS flash. |
+| lfssize | [size] | Set the configured LFS flash size and Log the current in-use and configures size of the LFS flash. |
 | lfsmount | | mount the LFS filesystem. |
 | lfsunmount | | unmount the LFS filesystem. |
 | lfsformat | | unmount, format and re-mount LFS filesystem. |
-| lfsformat | 0xnnnn | Set the configured LFS flash size, unmount, format and re-mount LFS filesystem. |
-| startdriver | DRVERNAME | start a driver by name. |
-| stopdriver | DRVERNAME | stop a driver by name. |
+| lfsformat | [size] | Set the configured LFS flash size, unmount, format and re-mount LFS filesystem.  e.g. `lfsformat 0x10000` |
+| startdriver | DRVERNAME | start a driver by name. e.g. `startdriver SSDP` |
+| stopdriver | DRVERNAME | stop a driver by name. e.g. `stopdriver IR` |
   
       
 # Console Command Examples
