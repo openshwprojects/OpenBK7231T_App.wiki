@@ -41,8 +41,8 @@ There are multiple console commands that allow you to automate your devices. Com
 | lfsunmount | | unmount the LFS filesystem. |
 | lfsformat | | unmount, format and re-mount LFS filesystem. |
 | lfsformat | [size] | Set the configured LFS flash size, unmount, format and re-mount LFS filesystem.  e.g. `lfsformat 0x10000` |
-| startdriver | DRVERNAME | start a driver by name. e.g. `startdriver SSDP` |
-| stopdriver | DRVERNAME | stop a driver by name. e.g. `stopdriver IR` |
+| startdriver | [drivername] | start a driver by name. e.g. `startdriver SSDP` |
+| stopdriver | [drivername] | stop a driver by name. e.g. `stopdriver IR` |
   
       
 # Console Command Examples
