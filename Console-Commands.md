@@ -41,6 +41,8 @@ There are multiple console commands that allow you to automate your devices. Com
 | lfsunmount | | unmount the LFS filesystem. |
 | lfsformat | | unmount, format and re-mount LFS filesystem. |
 | lfsformat | 0xnnnn | Set the configured LFS flash size, unmount, format and re-mount LFS filesystem. |
+| startdriver | DRVERNAME | start a driver by name. |
+| stopdriver | DRVERNAME | stop a driver by name. |
   
       
 # Console Command Examples
@@ -52,6 +54,7 @@ There are multiple console commands that allow you to automate your devices. Com
 | addChangeHandler Channel1 != 0  SendGet http://192.168.0.112/cm?cmnd=Power0%20On | This will set a Tasmota HTTP Power0 ON command when a channel 1 value become non-zero |
 | addChangeHandler Channel1 == 0  SendGet http://192.168.0.112/cm?cmnd=Power0%20Off | This will set a Tasmota HTTP Power0 OFF command when a channel 1 value become zero |
 | addChangeHandler Channel1 == 1 addRepeatingEvent 60 1 setChannel 1 0 | This will create a new repeating events with 1 repeat count and 60 seconds delay everytime Channel1 becomes 1. Basically, it will automatically turn off the light 60 seconds after you turn it on. TODO: clear previous event instance? |
+| startdriver SSDP | This will start the SSDP driver - your T or N device will appear in Windows Networking as an 'Other Device' |
 
 # Console Command argument expansion 
 
