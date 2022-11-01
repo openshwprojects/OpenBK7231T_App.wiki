@@ -35,6 +35,12 @@ There are multiple console commands that allow you to automate your devices. Com
 | CurrentSet     | [Value] | Used for BL0942/BL0937/etc calibration. Refer to BL0937 guide for more info. |
 | DGR_SendPower     | [GroupName][ChannelValues][ChannelsCount] | Sends a POWER message to given Tasmota Device Group with no reliability. Requires no prior setup and can control any group, but won't retransmit. |
 | DGR_SendBrightness     | [GroupName][Brightness] | Sends a Brightness message to given Tasmota Device Group with no reliability. Requires no prior setup and can control any group, but won't retransmit. |
+| lfssize | | Log the current in-use and configures size of the LFS flash. |
+| lfssize | 0xnnnn | Set the configured LFS flash size and Log the current in-use and configures size of the LFS flash. |
+| lfsmount | | mount the LFS filesystem. |
+| lfsunmount | | unmount the LFS filesystem. |
+| lfsformat | | unmount, format and re-mount LFS filesystem. |
+| lfsformat | 0xnnnn | Set the configured LFS flash size, unmount, format and re-mount LFS filesystem. |
   
       
 # Console Command Examples
