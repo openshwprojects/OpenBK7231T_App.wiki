@@ -1,4 +1,6 @@
-## [Introduction](./Home)
+## Home
+- ### [Introduction](./Home#introduction)
+- ### [Features](./Home#introduction#features)
 
 ## Get started
 - ### [Building](./Building)
