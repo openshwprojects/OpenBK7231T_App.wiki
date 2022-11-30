@@ -7,7 +7,7 @@ For guides on how to connect your device to a serial programmer, please refer to
 - Tasmota (ESPxxxx): [Hardware Preparation](https://tasmota.github.io/docs/Getting-Started/#hardware-preparation)
 - 
 
-## [BK7231T & BK7231N](./building-bk)
+## [BK7231T & BK7231N]
 In order to build the OpenBK repository for your device, you will need a valid installation of [Cygwin](https://www.cygwin.com/). You will also need [Git](https://www.cygwin.com/packages/summary/git.html) installed.
 
 > ⚠️ Warning   
@@ -64,9 +64,18 @@ Repositories used:
 - openshwprojects / [OpenBK7231N](https://github.com/openshwprojects/OpenBK7231N) – for BK7231<u>N</u>
 - openshwprojects / [OpenBK7231T](https://github.com/openshwprojects/OpenBK7231T) – for BK7231<u>T</u>
 
-## [XR809](./building-other) 
+## [XR809]
 
-old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/XR809
+Get XR809 SDK:
+https://github.com/openshwprojects/OpenXR809
+
+Checkout [this repository](https://github.com/openshwprojects/OpenBK7231T_App) to openxr809/project/oxr_sharedApp/shared/
+  
+Run ./build_oxr_sharedapp.sh
+  
+# Flashing for XR809
+  
+Get USB to UART converter, start phoenixMC.exe from OpenXR809 repository and follow this guide: https://www.elektroda.com/rtvforum/topic3806769.html
 
 ## [W600 & W601](./building-other) 
 
