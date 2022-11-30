@@ -1,28 +1,27 @@
-# Introduction
+# Start here
 
-- [Wiki Home](./Wiki-Home)
+## [OpenBeken Home](./Home)
 
-# Supported MCUs
+## Building & Flashing
 
 - [BK7231N](./BK7231N)
-
 - [BK7231T](./BK7231T)
-
 - [W800 W801](./W800-W801)
-
 - [XR809](./XR809)
 
-# Operation
+## [Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)
+
+## Using OpenBK
 
 - [Pin Roles](./Pin-Roles)
+- [Using console commands](./Examples-of-Console-Command-useage)
+- 
 
-- [Console Commands](./Console-Commands)
-
-  - [Use Cases](./Examples-of-Console-Command-useage)
-
-- [Detailed Guides, Examples and Further Reading](./Detailed-Guides,-Examples-and-Further-Reading)
+# Features
 
 - [Little FS (T & N)](./LittleFS)
+- [Console Commands](./Console-Commands)
+  - [Use Cases](./Examples-of-Console-Command-useage)
 
 # Technical
 
