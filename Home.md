@@ -28,8 +28,15 @@ While this repository is named "OpenBK7231T_App", it has evolved into a multipla
     More info: [W800-C400 programming tutorial][W800-C400f]
 - ### Others:
   - [BL602][]  
-  - [BL2028N][] (BLE specialised BK7231N])
-    More info: [Belon BL2028N - elektroda.com][BL2028Nf]
+  - [BL2028N][] (BLE specialised BK7231N])<br/>
+    More info: [Elektroda: BL2028N][BL2028Nf]  
+
+<!--- Table format
+|  |  |  |
+|---|---|---|
+| <b>Beken BK7231T</b>:<br>  [WB2S][]<br>  [WB3S][]<br>  [WB2L][]<br><br/> | <b>Beken BK7231N</b>:<br>  - [CB2S][]<br>  - [CB3S][]<br>  - [CB2L][]<br>  - [T34] (T34 is based on BK7231N) | <b>XR809</b>:<br>  - [XR1][]<br>  - [XR3][]<br/><br/><br/> |
+| <b>WinnerMicro</b>:<br>  - [W600][] / W601<br>    [PDF Datasheet][W600pdf]<br>  - W800 / W801<br>  - W800-C400  <br>    More info: [W800-C400 programming][W800-C400f] | <b>Others</b>:<br>  - [BL602][] <br>  - [BL2028N][] (BLE specialised BK7231N])<br>    More info: [Elektroda: BL2028N][BL2028Nf] <br/><br/><br/>|  |
+--->
 
 # Features
 
