@@ -1,4 +1,13 @@
-Building OpenBK requires different steps for different platforms. Please follow the right guide for your device.
+Building OpenBK requires different steps for different platforms. Please follow the right guide for your device. For information on **flashing your device**, see our [**Flashing** guide](./Flashing).
+
+- [BK7231T & BK7231N](#bk7231t--bk7231n)
+- [XR809](#xr809)
+- [W600 & W601](#W600--W601)
+- [W800 & W801](#W800--W801)
+
+old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W600-W601
+
+## [W800 & W801](./building-other) 
 
 ## Preparations
 
@@ -58,28 +67,22 @@ Advanced build:
 ./build_app.sh apps/openbk_custom-app openbk_custom-app 1.0.0
 ```
 
-Repositories used:
-- openshwprojects / [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App)
-- openshwprojects / [OpenBK7231N](https://github.com/openshwprojects/OpenBK7231N) – for BK7231<u>N</u>
-- openshwprojects / [OpenBK7231T](https://github.com/openshwprojects/OpenBK7231T) – for BK7231<u>T</u>
-
-## [XR809]
+## XR809
 
 Get XR809 SDK:
 https://github.com/openshwprojects/OpenXR809
 
-Checkout [this repository](https://github.com/openshwprojects/OpenBK7231T_App) to openxr809/project/oxr_sharedApp/shared/
+Clone [this repository](https://github.com/openshwprojects/OpenBK7231T_App) to openxr809/project/oxr_sharedApp/shared/
   
 Run ./build_oxr_sharedapp.sh
-  
-# Flashing for XR809
-  
-Get USB to UART converter, start phoenixMC.exe from OpenXR809 repository and follow this guide: https://www.elektroda.com/rtvforum/topic3806769.html
 
-## [W600 & W601](./building-other) 
+## W800 & W801
 
-old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W600-W601
+To build for W800 & W801, you need the [OpenW800 SDK fork](https://github.com/openshwprojects/OpenW800)
 
-## [W800 & W801](./building-other) 
+Clone [this repository](https://github.com/openshwprojects/OpenBK7231T_App), and place it into the `OpenW800\sharedAppContainer\sharedApp\src\devicegroups` directory in the SDK folder.
 
-old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W800-W801
+To compile, you only need C-Sky Development Suite for CK-CPU C/C++ Developers (V5.2.11 B20220512). 
+Get it here: <https://occ.t-head.cn/community/download> *(registration required)*
+
+The IDE/compiler bundle used in this guide was `cds-windows-mingw-elf_tools-V5.2.11-20220512-2012.zip`
