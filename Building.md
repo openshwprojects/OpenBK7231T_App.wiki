@@ -7,7 +7,7 @@ For guides on how to connect your device to a serial programmer, please refer to
 - Tasmota (ESPxxxx): [Hardware Preparation](https://tasmota.github.io/docs/Getting-Started/#hardware-preparation)
 - 
 
-## [BK7231T & BK7231N]
+## BK7231T & BK7231N
 In order to build the OpenBK repository for your device, you will need a valid installation of [Cygwin](https://www.cygwin.com/). You will also need [Git](https://www.cygwin.com/packages/summary/git.html) installed.
 
 > ⚠️ Warning   
