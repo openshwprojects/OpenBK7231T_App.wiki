@@ -2,7 +2,6 @@ Building OpenBK requires different steps for different platforms. Please follow 
 
 - [BK7231T & BK7231N](#bk7231t--bk7231n)
 - [XR809](#xr809)
-- [W600 & W601](#W600--W601)
 - [W800 & W801](#W800--W801)
 
 old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W600-W601
