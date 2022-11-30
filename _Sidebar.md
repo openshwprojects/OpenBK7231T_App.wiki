@@ -5,17 +5,8 @@
 
 ## Get started
 - ### [Building](./Building)
-- ### Flashing
-  - ### Basics
-  - [BK7231N](./BK7231N)  
-  **Tuya:** CB3S, CB2S, CB2L, WB2L, T34, .. 
-  - [BK7231T](./BK7231T)  
-  **Tuya:** WB3S, WB2S, WB2L, ..    
-  - [XR809](./XR809)   
-  **Tuya:** XR1-IPEX, XR3
-  - [WinnerMicro W800 / W801](./W800-W801)
-  - ### **[Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)**
-
+- ### [Flashing](./Flashing)  
+- ### **[Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)**
 
 ## Configuring OpenBK
 
