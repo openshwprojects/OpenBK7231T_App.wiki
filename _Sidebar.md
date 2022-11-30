@@ -1,13 +1,12 @@
-# Start here
+## [OpenBeken Home](./Home)
 
-### [OpenBeken Home](./Home)
+## Building & Flashing
 
-### Building & Flashing
-
-- [BK7231N](./BK7231N)
-- [BK7231T](./BK7231T)
-- [W800 W801](./W800-W801)
-- [XR809](./XR809)
+### [General](./flashing-general)
+#### [Beken BK7231N](./BK7231N)
+#### [Beken BK7231T](./BK7231T)
+#### [WinnerMicro W800 / W801](./W800-W801)
+#### [XR809](./XR809)
 
 ### [Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)
 
