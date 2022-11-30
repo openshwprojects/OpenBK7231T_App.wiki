@@ -1,7 +1,8 @@
 ## [Introduction](./Home)
 
-## [Building](./Building)
-## Flashing
+## Get started
+- ### [Building](./Building)
+- ### Flashing
   - ### Basics
   - [BK7231N](./BK7231N)  
   **Tuya:** CB3S, CB2S, CB2L, WB2L, T34, .. 
