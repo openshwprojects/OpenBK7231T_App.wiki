@@ -1,5 +1,12 @@
 Building OpenBK requires different steps for different platforms. Please follow the right guide for your device.
 
+# Connections
+
+For guides on how to connect your device to a serial programmer, please refer to these rich resources, some from other projects:
+
+- Tasmota (ESPxxxx): [Hardware Preparation](https://tasmota.github.io/docs/Getting-Started/#hardware-preparation)
+- 
+
 ## [BK7231T & BK7231N](./building-bk)
 
 Repositories used:
