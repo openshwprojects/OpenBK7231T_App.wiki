@@ -1,6 +1,6 @@
 ## Home
 - ### [Introduction](./Home#introduction)
-  - [Supported platforms](./Home#supported-platforms-chips)
+- ### [Supported platforms](./Home#supported-platforms-chips)
 - ### [Features](./Home#introduction#features)
 
 ## Get started
