@@ -1,0 +1,50 @@
+In order to build the OpenBK repository for your device, you will need a valid installation of [Cygwin](https://www.cygwin.com/). You will also need [Git](https://www.cygwin.com/packages/summary/git.html) installed.
+
+> ⚠️ Warning   
+> The build process for OpenBK has not been verified to work with [Git Bash](https://git-scm.com/downloads) (MinGW). Use it at your own risk.
+
+Remember to replace all references to a specific SDK/chip (eg. BK7231N) with the appropriate version for your SDK. We will be using the BK7231N in this guide.
+
+## 1) Download the appropriate SDK for your device:
+
+❗Take note to download the SDK version that is appropriate for your device. If you're not sure, then [check your module] type first before proceeding.
+
+Repositories:
+
+  - [BK7231<u>N</u>](https://github.com/openshwprojects/OpenBK7231N)
+  - [BK7231<u>T</u>](https://github.com/openshwprojects/OpenBK7231T)
+
+Navigate to your workspace (eg. C:\OpenBK), and clone the repository
+
+```bash
+cd C:/OpenBK
+git clone https://github.com/openshwprojects/OpenBK7231N
+```
+
+## 2) Install the app repository
+
+Move into the just-downloaded folder *(repository name)*, and clone the app repository [(openshwprojects/OpenBK7231T_App)](https://github.com/openshwprojects/OpenBK7231T_App) into the `apps` folder. 
+
+```bash
+cd ./OpenBK7231N
+git clone https://github.com/openshwprojects/OpenBK7231T_App apps\OpenBK7231T_App
+```
+
+The application should now be located (in your project directory) at `C:\OpenBK\OpenBK7231N\apps\OpenBK7231T_App\`.
+
+## 3) Build the project
+
+**These next steps will require a Cygwin terminal.**
+
+→ To get started, **open a Cygwin prompt**. 
+
+Next, build the project at its root directory (eg. C:/OpenBK/OpenBK7231N).   
+The *Advanced build* can be used when you have an app folder that differs from the one in [step 2](#2-install-the-app-repository)
+
+```bash
+Default build:
+./b.sh
+
+Advanced build:
+./build_app.sh apps/openbk_custom-app openbk_custom-app 1.0.0
+```
