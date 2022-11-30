@@ -10,7 +10,7 @@
 
 ## Configuring OpenBK
 
-- [Using console commands](./Examples-of-Console-Command-useage)
+- [Using console commands](./Examples-of-Console-Command-usage)
 - [Configuring IO Pins](./Pin-Roles)
 - [Using LittleFS](./LittleFS)
 
