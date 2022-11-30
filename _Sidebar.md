@@ -1,8 +1,8 @@
-- ## [Introduction](./Home)
+## [Introduction](./Home)
 
-- ## Building
+## Building
   - ### Basics
-- ## Flashing
+## Flashing
   - ### Basics
   - [BK7231N](./BK7231N)  
   **Tuya:** CB3S, CB2S, CB2L, WB2L, T34, .. 
@@ -14,13 +14,13 @@
   - ### **[Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)**
 
 
-- ## Configuring OpenBK
+## Configuring OpenBK
 
 - [Using console commands](./Examples-of-Console-Command-useage)
 - [Configuring IO Pins](./Pin-Roles)
 - [Using LittleFS](./LittleFS)
 
-- ## Technical
+## Technical
 
 - [Flash Layout](./Flash-Layout)
 - [SWITCH WF BL602](./SWITCH-WF-BL602)
