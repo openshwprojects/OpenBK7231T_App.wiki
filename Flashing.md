@@ -2,7 +2,7 @@
 
 ## Flashing software
 
-- BKwriter 1.60
+- [BKwriter v1.60](https://github.com/openshwprojects/OpenBK7231T/blob/master/bk_writer1.60.zip)
 - [hid_download_py](https://github.com/OpenBekenIOT/hid_download_py)
 
 **⚠️Warning**
