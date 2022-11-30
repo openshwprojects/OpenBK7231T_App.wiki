@@ -1,7 +1,6 @@
 ## [Introduction](./Home)
 
-## Building
-  - ### Basics
+## [Building](./Building)
 ## Flashing
   - ### Basics
   - [BK7231N](./BK7231N)  
