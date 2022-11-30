@@ -10,30 +10,29 @@ For guides on how to connect your device to a serial programmer, please refer to
 ## BK7231T & BK7231N
 In order to build the OpenBK repository for your device, you will need a valid installation of [Cygwin](https://www.cygwin.com/). You will also need [Git](https://www.cygwin.com/packages/summary/git.html) installed.
 
-> ⚠️ Warning   
-> The build process for OpenBK has not been verified to work with [Git Bash](https://git-scm.com/downloads) (MinGW). Use it at your own risk.
+> ⚠️ The build process for OpenBK has not been verified to work with [Git Bash](https://git-scm.com/downloads) (MinGW). Use it at your own risk.
 
-Remember to replace all references to a specific SDK/chip (eg. BK7231N) with the appropriate version for your SDK. We will be using the BK7231N in this guide.
+### 1) Download the SDK
 
-### 1) Download the appropriate SDK for your device:
-
-❗Take note to download the SDK version that is appropriate for your device. If you're not sure, then [check your module] type first before proceeding.
-
-Repositories:
-
-  - [BK7231<u>N</u>](https://github.com/openshwprojects/OpenBK7231N)
-  - [BK7231<u>T</u>](https://github.com/openshwprojects/OpenBK7231T)
-
-Navigate to your workspace (eg. C:\OpenBK), and clone the repository
+Navigate to your workspace (eg. C:\OpenBK), and clone the repository.
 
 ```bash
 cd C:/OpenBK
 git clone https://github.com/openshwprojects/OpenBK7231N
 ```
 
+**BK7231T:** Replace references to "BK7231N" with "BK7231T". We will be using the BK7231N in this guide.
+
+Download SDK:
+
+  - openshwprojects / [OpenBK7231N](https://github.com/openshwprojects/OpenBK7231N) – for BK7231<u>N</u>
+  - openshwprojects / [OpenBK7231T](https://github.com/openshwprojects/OpenBK7231T) – for BK7231<u>T</u>
+
+> ❗Take note to download the SDK version that is appropriate for your device. If you're not sure, then <a href="./">check your module</a> type before proceeding
+
 ### 2) Install the app repository
 
-Move into the just-downloaded folder *(repository name)*, and clone the app repository [(openshwprojects/OpenBK7231T_App)](https://github.com/openshwprojects/OpenBK7231T_App) into the `apps` folder. 
+Move into the just-downloaded folder *(repository name)*, and clone the app repository openshwprojects / [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) into the `apps` folder. 
 
 ```bash
 cd ./OpenBK7231N
