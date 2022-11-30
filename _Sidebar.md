@@ -1,29 +1,29 @@
 # Start here
 
-## [OpenBeken Home](./Home)
+### [OpenBeken Home](./Home)
 
-## Building & Flashing
+### Building & Flashing
 
 - [BK7231N](./BK7231N)
 - [BK7231T](./BK7231T)
 - [W800 W801](./W800-W801)
 - [XR809](./XR809)
 
-## [Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)
+### [Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)
 
-## Using OpenBK
+### Using OpenBK
 
 - [Pin Roles](./Pin-Roles)
 - [Using console commands](./Examples-of-Console-Command-useage)
 - 
 
-# Features
+## Features
 
 - [Little FS (T & N)](./LittleFS)
 - [Console Commands](./Console-Commands)
   - [Use Cases](./Examples-of-Console-Command-useage)
 
-# Technical
+## Technical
 
 - [Flash Layout](./Flash-Layout)
 
