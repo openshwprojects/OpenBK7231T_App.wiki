@@ -1,12 +1,12 @@
 ## Home
-- ### [Introduction](./Home#introduction)
-- ### [Supported platforms](./Home#supported-platforms-chips)
-- ### [Features](./Home#introduction#features)
+- [Introduction](./Home#introduction)
+- [Supported platforms](./Home#supported-platforms-chips)
+- [Features](./Home#introduction#features)
 
 ## Get started
-- ### [Building](./Building)
-- ### [Flashing](./Flashing)  
-- ### **[Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)**
+- [Building](./Building)
+- [Flashing](./Flashing)  
+- **[Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)**
 
 ## Configuring OpenBK
 
