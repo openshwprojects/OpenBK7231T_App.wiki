@@ -7,26 +7,26 @@ Some of the totem pole features are MQTT support, [Home Assistant][hass] compati
 While this repository is named "OpenBK7231T_App", it has evolved into a multiplatform app supporting a wide spectrum of platforms from various manufacturers.
 
 ## Supported platforms (chips):
-- ### Beken BK7231T:
+- ### Beken BK7231T
   - [WB2S][]
   - [WB3S][]
   - [WB2L][]
-- ### Beken BK7231N:
+- ### Beken BK7231N
   - [CB2S][]
   - [CB3S][]
   - [CB2L][]
   - WB2L_M1
   - [T34] (T34 is based on BK7231N)
-- ### XR809:
+- ### XR809
   - [XR1][]
   - [XR3]()
-- ### WinnerMicro:
+- ### WinnerMicro
   - [W600][] / W601   
     [PDF Datasheet][W600pdf]
   - W800 / W801
   - W800-C400   
     More info: [W800-C400 programming tutorial][W800-C400f]
-- ### Others:
+- ### Others
   - [BL602][]  
   - [BL2028N][] (BLE specialised BK7231N])<br/>
     More info: [Elektroda: BL2028N][BL2028Nf]  
