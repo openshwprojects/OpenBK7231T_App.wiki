@@ -1,26 +1,30 @@
 ## [OpenBeken Home](./Home)
 
+### Features
+- #### [Little FS (T & N)](./LittleFS)
+- #### [Console Commands](./Console-Commands)
+
 ## Building & Flashing
 
-### [General](./flashing-general)
-#### [Beken BK7231N](./BK7231N)
-#### [Beken BK7231T](./BK7231T)
-#### [WinnerMicro W800 / W801](./W800-W801)
-#### [XR809](./XR809)
+### [General guide](./flashing-general)
+### Device specific 
+
+- [BK7231N](./BK7231N)  
+  **Tuya:** CB3S, CB2S, CB2L, WB2L, T34, .. 
+- [BK7231T](./BK7231T)  
+  **Tuya:** WB3S, WB2S, WB2L, ..    
+- [XR809](./XR809)   
+  **Tuya:** XR1-IPEX, XR3
+- WinnerMicro W800 / W801](./W800-W801)
 
 ### [Detailed guides & examples](./Detailed-Guides,-Examples-and-Further-Reading)
 
-### Using OpenBK
+## Using OpenBK
 
-- [Pin Roles](./Pin-Roles)
-- [Using console commands](./Examples-of-Console-Command-useage)
-- 
+### [Using console commands](./Examples-of-Console-Command-useage)
+### [Configuring IO Pins](./Pin-Roles)
 
-## Features
 
-- [Little FS (T & N)](./LittleFS)
-- [Console Commands](./Console-Commands)
-  - [Use Cases](./Examples-of-Console-Command-useage)
 
 ## Technical
 
