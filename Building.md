@@ -10,3 +10,11 @@ Repositories used:
 ## [XR809](./building-other) 
 
 old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/XR809
+
+## [W600 & W601](./building-other) 
+
+old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W600-W601
+
+## [W800 & W801](./building-other) 
+
+old link: https://github.com/openshwprojects/OpenBK7231T_App/wiki/W800-W801
