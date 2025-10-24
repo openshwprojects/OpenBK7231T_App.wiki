@@ -1,6 +1,6 @@
-You can set pin roles in "Configure Module" section or use one of predefined templates from "Quick config" subpage.
-For each pin, you also set coresponding channel value. This is needed for modules with multiple relays. If you have 3 relays and 3 buttons, you need to use channel values like 1, 2, and 3. Just enter '1' in the text field, etc.
-Currently available pin roles:
+You can set pin roles in "**Configure Module**" section or use one of predefined templates from "Quick config" subpage.
+For each pin, you also set corresponding channel value, which is an alias name used e.g. by MQTT. It is also needed for modules with multiple relays. If you have 3 relays and 3 buttons, you need to use channel values like 1, 2, and 3. Just enter '1' in the text field, etc.
+Current main pin roles:
 - **B**u**t**to**n**
 - **B**u**t**to**n_n** (as Button but pin logical value is inversed)
 - **B**u**t**to**nT**o**g**g**l**e**All** - this button toggles all channels at once
